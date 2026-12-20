@@ -1,0 +1,95 @@
+[project]
+site_name = "GPS: Guide, Please, Seriously"
+site_description = "Guide pratiche scritte da amici per amici, passo passo, anche per chi non è del mestiere"
+site_url = "https://piero-93.github.io/gps-guide-please-seriously/"
+copyright = "Testi sotto licenza CC BY-SA 4.0"
+
+repo_url = "https://github.com/Piero-93/gps-guide-please-seriously"
+repo_name = "Piero-93/gps-guide-please-seriously"
+edit_uri = "edit/main/docs/"
+
+extra_css = ["stylesheets/extra.css"]
+
+nav = [
+  { "Home" = "index.md" },
+  { "Inizia qui" = "inizia-qui.md" },
+  { "Giochi e retrogaming" = [
+    "giochi/index.md",
+    "giochi/batocera-pc-vecchi/index.md",
+    "giochi/giochi-windows-su-linux/index.md",
+    "giochi/age-of-empires-ii-su-linux/index.md",
+    "giochi/call-of-duty-4-su-linux/index.md",
+    "giochi/battlefield-2-su-linux/index.md",
+  ] },
+  { "Media server" = [
+    "media-server/index.md",
+    "media-server/stack-arr/index.md",
+  ] },
+  { "Software libero" = [
+    "software-libero/index.md",
+    "software-libero/contribuire-a-un-progetto/index.md",
+  ] },
+  { "Glossario" = "glossario.md" },
+]
+
+[project.theme]
+custom_dir = "overrides"
+language = "it"
+features = [
+  "content.action.edit",
+  "content.code.copy",
+  "content.tabs.link",
+  "content.tooltips",
+  "navigation.footer",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.path",
+  "navigation.sections",
+  "navigation.top",
+  "navigation.tracking",
+  "search.highlight",
+]
+
+[project.theme.icon]
+logo = "lucide/compass"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Passa al tema chiaro"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Passa al tema scuro"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Segui il tema del sistema"
+
+[project.markdown_extensions]
+abbr = {}
+admonition = {}
+attr_list = {}
+def_list = {}
+footnotes = {}
+md_in_html = {}
+toc.permalink = true
+pymdownx.betterem = {}
+pymdownx.details = {}
+pymdownx.emoji.emoji_generator = "zensical.extensions.emoji.to_svg"
+pymdownx.emoji.emoji_index = "zensical.extensions.emoji.twemoji"
+pymdownx.highlight.anchor_linenums = true
+pymdownx.highlight.line_spans = "__span"
+pymdownx.highlight.pygments_lang_class = true
+pymdownx.inlinehilite = {}
+pymdownx.keys = {}
+pymdownx.mark = {}
+pymdownx.snippets.auto_append = ["includes/abbreviazioni.md"]
+pymdownx.superfences = {}
+pymdownx.tabbed.alternate_style = true
+pymdownx.tabbed.combine_header_slug = true
+pymdownx.tasklist.custom_checkbox = true

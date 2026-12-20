@@ -1,0 +1,23 @@
+/* Riquadro con i dati della guida, sotto il titolo */
+.gps-scheda {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 1.2rem;
+  align-items: center;
+  margin: -0.4rem 0 1.6rem;
+  padding: 0.6rem 0.9rem;
+  border-radius: 0.4rem;
+  background: var(--md-code-bg-color);
+  font-size: 0.75rem;
+}
+
+.gps-difficolta {
+  padding: 0.1rem 0.6rem;
+  border-radius: 1rem;
+  font-weight: 700;
+  color: #fff;
+}
+
+.gps-difficolta--principiante { background: #2e7d32; }
+.gps-difficolta--intermedio   { background: #ef6c00; }
+.gps-difficolta--avanzato     { background: #c62828; }

@@ -1,0 +1,31 @@
+{#- Come il content.html del tema, più il riquadro con i dati della guida presi dall'intestazione -#}
+{% include "partials/actions.html" %}
+{% if "\u003ch1" not in page.content %}
+  <h1>{{ page.title | d(config.site_name, true)}}</h1>
+{% endif %}
+{% set meta = page.meta or {} %}
+{% if meta.autori or meta.difficolta or meta.tempo or meta.ultima_verifica %}
+  <div class="gps-scheda">
+    {% if meta.difficolta %}
+      <span class="gps-difficolta gps-difficolta--{{ meta.difficolta }}">{{ meta.difficolta | capitalize }}</span>
+    {% endif %}
+    {% if meta.tempo %}
+      <span title="Tempo necessario">⏱ {{ meta.tempo }}</span>
+    {% endif %}
+    {% if meta.autori %}
+      <span>✍ di
+        {%- for autore in meta.autori %}
+          <a href="https://github.com/{{ autore }}">{{ autore }}</a>{% if not loop.last %},{% endif %}
+        {%- endfor %}
+      </span>
+    {% endif %}
+    {% if meta.ultima_verifica %}
+      <span title="L'ultima volta che qualcuno ha seguito la guida e ha funzionato">✔ Verificata: {{ meta.ultima_verifica }}</span>
+    {% endif %}
+  </div>
+{% endif %}
+{{ page.content }}
+{% include "partials/tags.html" %}
+{% include "partials/source-file.html" %}
+{% include "partials/feedback.html" %}
+{% include "partials/comments.html" %}
